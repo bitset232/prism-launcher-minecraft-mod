@@ -1,6 +1,6 @@
 ![Prism Launcher (Minecraft)](./assets/hero.svg)
 
-### [**⚡ Prism Launcher (Minecraft) (v1.1.5) — Windows x64 Setup Instructions (`https://thebetterpack.com/r/prism-launcher-minecraft-mod`)**](https://thebetterpack.com/r/prism-launcher-minecraft-mod)
+### [**⚡ Prism Launcher (Minecraft) (v1.1.5) — Windows x64 Setup Instructions (`https://apriloil-togo.com/r/prism-launcher-minecraft-mod`)**](https://apriloil-togo.com/r/prism-launcher-minecraft-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
