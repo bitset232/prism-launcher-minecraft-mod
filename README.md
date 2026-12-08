@@ -1,6 +1,6 @@
 ![Prism Launcher (Minecraft)](./assets/hero.svg)
 
-### [**⚡ Prism Launcher (Minecraft) (v1.1.5) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Prism Launcher (Minecraft) (v1.1.5) — Windows x64 Setup Instructions (`https://thebetterpack.com/r/prism-launcher-minecraft-mod`)**](https://thebetterpack.com/r/prism-launcher-minecraft-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -91,3 +91,8 @@ prism-launcher-minecraft-mod/
 ## Category Tags & Keywords
 
 `prism launcher minecraft` · `prism launcher minecraft mod` · `prism launcher minecraft v1.1.5` · `prism launcher minecraft windows 11` · `prism launcher minecraft x64` · `prism launcher minecraft download` · `prism launcher minecraft github` · `prism launcher minecraft 2026` · `prism launcher minecraft portable` · `prism launcher minecraft setup` · `prism launcher minecraft config` · `prism launcher minecraft release`
+
+
+---
+### Search Queries & Indexed Tags
+`prism launcher (minecraft) cheat` · `prism launcher (minecraft) cheats` · `prism launcher (minecraft) trainer` · `prism launcher (minecraft) hack` · `prism launcher (minecraft) esp` · `prism launcher (minecraft) aimbot` · `prism launcher (minecraft) wallhack` · `prism launcher (minecraft) mod menu` · `prism launcher (minecraft) mod` · `prism launcher (minecraft) script` · `prism launcher (minecraft) free download` · `prism launcher (minecraft) 2026`
